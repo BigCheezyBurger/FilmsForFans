@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101014;
+    color: white;
+}
+
+/* AUTHENTICATION PAGE */
+
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.85),
+            rgba(0, 0, 0, 0.9)
+        ),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+    background-size: cover;
+    background-position: center;
+}
+
+/* AUTHENTICATION CONTAINER */
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    background: #1c1c24;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* LOGO */
+
+.logo {
+    color: #e50914;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* HEADINGS */
+
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 25px;
+}
+
+.auth-container p {
+    text-align: center;
+    color: #b8b8c2;
+    margin-bottom: 22px;
+    line-height: 1.5;
+}
+
+/* FORM LABELS */
+
+.auth-container label {
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #eeeeee;
+}
+
+/* INPUT FIELDS */
+
+.auth-container input {
+    width: 100%;
+    padding: 13px;
+    background: #292933;
+    border: 1px solid #41414b;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.auth-container input:focus {
+    border-color: #e50914;
+}
+
+/* BUTTON */
+
+.auth-container button {
+    width: 100%;
+    padding: 14px;
+    background: #e50914;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-container button:hover {
+    background: #b20710;
+}
+
+/* LINKS */
+
+.auth-container a {
+    color: #ff4545;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+/* ERROR AND SUCCESS MESSAGES */
+
+.error-message {
+    background: #542126;
+    color: #ffb4b4;
+    border: 1px solid #9f303b;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+.success-message {
+    background: #183c29;
+    color: #9cf0bd;
+    border: 1px solid #287c4b;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 480px) {
+    .auth-container {
+        padding: 25px;
+    }
+}
+
+
+/* =========================================================
+   FILMSFORFANS MOVIE ACTIONS, RATINGS, AND WATCHLIST
+   ========================================================= */
+.add-movie-panel {
+    margin: 10px 0 55px;
+    padding: 28px;
+    background: #1b1b23;
+    border: 1px solid #30303a;
+    border-radius: 12px;
+}
+.add-movie-panel h2 { margin: 0 0 8px; color: #fff; }
+.add-movie-panel p { color: #aaaab5; margin: 0 0 20px; }
+.movie-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.movie-form label, .rating-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    color: #d7d7df;
+    font-size: 13px;
+    font-weight: 600;
+}
+.movie-form input, .movie-form textarea, .rating-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    color: #f5f5f7;
+    background: #292933;
+    border: 1px solid #41414b;
+    border-radius: 6px;
+    font: inherit;
+}
+.movie-form input:focus, .movie-form textarea:focus, .rating-form select:focus {
+    outline: 2px solid #e50914;
+    outline-offset: 1px;
+}
+.movie-form .wide-field { grid-column: 1 / -1; }
+.movie-form button { justify-self: start; }
+.notice { margin: 18px 0; padding: 13px 16px; border-radius: 7px; }
+.notice.success { color: #a9efc0; background: #183c29; border: 1px solid #287c4b; }
+.notice.error { color: #ffc0c0; background: #542126; border: 1px solid #9f303b; }
+.login-prompt, .card-login { color: #b9b9c2; }
+.login-prompt a, .card-login a, .home-empty a { color: #ff555d; }
+.rating-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+    margin: 14px 0 12px;
+    color: #f2f2f5;
+    font-size: 13px;
+}
+.rating-stars { color: #ffc247; letter-spacing: 1px; font-size: 15px; }
+.rating-summary small { color: #9999a4; }
+.rating-form { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: end; }
+.rating-form label { grid-column: 1 / -1; }
+.rating-form select { min-width: 0; }
+.small-action {
+    padding: 9px 12px;
+    color: white;
+    background: #e50914;
+    border: 0;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.small-action:hover { background: #b20710; }
+.secondary-action { background: #34343f; }
+.secondary-action:hover { background: #484854; }
+.watchlist-form { margin-top: 10px; }
+.watchlist-form button, .home-movie-info form button { width: 100%; }
+.watchlist-main { min-height: 65vh; }
+@media (max-width: 650px) {
+    .movie-form { grid-template-columns: 1fr; }
+    .movie-form .wide-field { grid-column: auto; }
+    .add-movie-panel { padding: 20px; }
+}
